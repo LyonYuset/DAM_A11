@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Paleta Azulada Verdosa y Grisácea (Ajustada a más gris) -->
+    <color name="bg_main_gray">#DCE4E4</color>
+    <color name="bg_card_gray">#F2F6F6</color>
+    <color name="teal_primary">#3B827C</color>
+    <color name="teal_dark">#1F4542</color>
+    <color name="teal_light">#B2D1CF</color>
+    <color name="text_main">#1A3634</color>
+    <color name="text_sub">#4A6361</color>
+</resources>

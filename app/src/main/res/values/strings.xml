@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">DAM_A11</string>
+    <string name="title_app">Calculadora de Descuento</string>
+    <string name="hint_total_compra">Total a comprar</string>
+    <string name="hint_color_bolita">Color Bolita</string>
+    <string name="btn_calcular">Calcular</string>
+    <string name="label_descuento">Descuento: $%s</string>
+    <string name="label_color">Color: %s</string>
+    <string name="label_total_pagar">Cantidad del pago: $%s</string>
+    <string name="error_monto">Por favor ingrese el monto de la compra</string>
+    <string name="error_color">Por favor seleccione un color</string>
+    <string name="msg_color_no_reconocido">Color no reconocido. No se hará descuento.</string>
+</resources>
